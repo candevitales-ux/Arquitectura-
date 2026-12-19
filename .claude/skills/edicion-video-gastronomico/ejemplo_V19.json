@@ -1,0 +1,27 @@
+{
+  "video": "V19.mov",
+  "textos": [
+    {"ini":0.10,"fin":2.30,"y":0.38,"lineas":[["DÍA DE CAMPO","w",42],["CON PILETAS","y",44]]},
+    {"ini":2.45,"fin":5.20,"y":0.30,"emojis":["1f4a6"],"lineas":[["SE HABILITARON SUS","w",40],["2 GRANDES PILETAS","y",44]]},
+    {"ini":6.20,"fin":8.90,"y":0.36,"lineas":[["PICADA DE BIENVENIDA","w",42],["CON BARRA DE BEBIDAS","y",34]]},
+    {"ini":10.60,"fin":13.15,"y":0.30,"lineas":[["BUFFET LIBRE","w",42],["ENSALADAS Y PLATOS FRÍOS","y",34]]},
+    {"ini":13.95,"fin":15.55,"y":0.50,"emojis":["1f969","1f525"],"lineas":[["EL ESPECTACULAR","w",40],["ASADO","y",46]]},
+    {"ini":16.85,"fin":18.12,"y":0.36,"lineas":[["REPETÍS TODAS LAS","w",40],["VECES QUE QUIERAS","y",42]]},
+    {"ini":18.95,"fin":21.15,"y":0.40,"emojis":["1f36e"],"lineas":[["NO ES UNO POR PERSONA","w",38],["SON ILIMITADOS","y",44]]},
+    {"ini":27.55,"fin":29.50,"y":0.22,"emojis":["2600-fe0f"],"lineas":[["RODIZIO EN VERANO","w",40],["UN MUY BUEN PLAN","y",42]]},
+    {"ini":29.56,"fin":32.40,"y":0.24,"lineas":[["¿TUS HIJOS SE ABURREN","w",38],["CUANDO SALEN A COMER?","y",38]]},
+    {"ini":33.98,"fin":36.85,"y":0.165,"lineas":[["HAY","w",42],["ESTACIONAMIENTO","y",44]]},
+    {"ini":37.50,"fin":39.75,"y":0.30,"lineas":[["MERIENDA, GRANJA","w",42],["Y MUCHAS ACTIVIDADES MÁS","y",34]]},
+    {"ini":40.70,"fin":43.07,"y":0.30,"emojis":["1f4f2"],"lineas":[["MANDÁSELO A QUIEN","w",40],["TE DEBA UN FAVOR","y",42]]}
+  ],
+  "sonidos": [
+    {"t":0.10,"sfx":"blip2","vol":0.16},
+    {"t":3.90,"sfx":"splash","vol":0.20},
+    {"t":10.60,"sfx":"blip","vol":0.14},
+    {"t":13.90,"sfx":"sizzle","vol":0.12},
+    {"t":20.35,"sfx":"ding","vol":0.16},
+    {"t":29.35,"sfx":"whoosh","vol":0.14},
+    {"t":33.98,"sfx":"blip","vol":0.14},
+    {"t":40.70,"sfx":"send","vol":0.18}
+  ]
+}
